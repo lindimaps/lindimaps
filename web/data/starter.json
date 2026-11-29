@@ -383,25 +383,41 @@
         "_key": "history-0",
         "_type": "aboutItem",
         "titleSq": "Fillimet",
-        "descriptionSq": "Fillimi i konceptit të një platforme që pasqyron pasionin dhe përvojën time në fushën e Gjeoinformacionit (GIS)",
+        "descriptionSq": "LindiMaps lindi si një iniciativë e ndërtuar mbi pasionin për gjeoinformatikën, hartografinë digjitale dhe teknologjitë gjeohapësinore.",
         "titleEn": "The Beginnings",
-        "descriptionEn": "The inception of a platform concept reflecting my passion and experience in the field of Geoinformation (GIS)."
+        "descriptionEn": "LindiMaps emerged as an initiative driven by a passion for geoinformatics, digital cartography, and geospatial technologies."
       },
       {
         "_key": "history-1",
         "_type": "aboutItem",
-        "titleSq": "Zgjerimi",
-        "descriptionSq": "Integrimi i teknologjive GIS dhe Remote Sensing në bashkëpunimet e para me sektorin publik.",
-        "titleEn": "Expansion",
-        "descriptionEn": "Integration of GIS and Remote Sensing technologies in the initial collaborations with the public sector."
+        "titleSq": "Zhvillimi profesional",
+        "descriptionSq": "Zgjerimi i ekspertizës në GIS, Remote Sensing dhe Earth Observation përmes përvojës profesionale, kërkimit shkencor dhe kontributit në projekte kombëtare dhe ndërkombëtare.",
+        "titleEn": "Professional Growth",
+        "descriptionEn": "Expanding expertise in GIS, Remote Sensing, and Earth Observation through professional experience, scientific research, and contributions to national and international projects."
       },
       {
         "_key": "history-2",
         "_type": "aboutItem",
-        "titleSq": "Risi në GIS",
-        "descriptionSq": "Një pikë referimi për zgjidhje dhe planifikime të ndryshme gjeohapësinore.",
-        "titleEn": "Innovation in GIS",
-        "descriptionEn": "A reference point for various geospatial solutions and planning."
+        "titleSq": "Inovacioni teknologjik",
+        "descriptionSq": "Integrimi i inteligjencës artificiale, automatizimit dhe inxhinierisë së softuerit në zhvillimin e zgjidhjeve të avancuara gjeohapësinore.",
+        "titleEn": "Technological Innovation",
+        "descriptionEn": "Integrating Artificial Intelligence, automation, and software engineering into the development of advanced geospatial solutions."
+      },
+      {
+        "_key": "history-3",
+        "_type": "aboutItem",
+        "titleSq": "Shkenca dhe edukimi",
+        "descriptionSq": "Ndërthurja e kërkimit shkencor, publikimeve akademike dhe mësimdhënies universitare me përvojën praktike dhe zhvillimin teknologjik.",
+        "titleEn": "Science and Education",
+        "descriptionEn": "Bridging scientific research, academic publications, and university teaching with practical experience and technological development."
+      },
+      {
+        "_key": "history-4",
+        "_type": "aboutItem",
+        "titleSq": "Vizioni për të ardhmen",
+        "descriptionSq": "Zhvillimi i një platforme që bashkon shkencën, inxhinierinë dhe teknologjinë për të adresuar sfidat e një bote gjithnjë e më digjitale.",
+        "titleEn": "Vision for the Future",
+        "descriptionEn": "Developing a platform that brings together science, engineering, and technology to address the challenges of an increasingly digital world."
       }
     ],
     "values": [
@@ -409,25 +425,49 @@
         "_key": "values-0",
         "_type": "aboutItem",
         "titleSq": "Inovacioni",
-        "descriptionSq": "Përdorimi i teknologjive më të fundit satelitore dhe GIS për zgjidhje territoriale.",
+        "descriptionSq": "Përqafimi i teknologjive të avancuara dhe metodologjive bashkëkohore për krijimin e zgjidhjeve inteligjente dhe funksionale.",
         "titleEn": "Innovation",
-        "descriptionEn": "Use of the latest satellite and GIS technologies for territorial solutions."
+        "descriptionEn": "Embracing advanced technologies and modern methodologies to create intelligent and functional solutions."
       },
       {
         "_key": "values-1",
         "_type": "aboutItem",
         "titleSq": "Saktësia",
-        "descriptionSq": "Integriteti i të dhënave gjeohapësinore si prioritet absolut në çdo projekt.",
+        "descriptionSq": "Përkushtimi ndaj cilësisë, besueshmërisë dhe saktësisë së të dhënave, analizave dhe produkteve gjeohapësinore.",
         "titleEn": "Accuracy",
-        "descriptionEn": "Integrity of geospatial data as an absolute priority in every project."
+        "descriptionEn": "A commitment to the quality, reliability, and accuracy of geospatial data, analyses, and products."
       },
       {
         "_key": "values-2",
         "_type": "aboutItem",
         "titleSq": "Integriteti",
-        "descriptionSq": "Transparencë dhe profesionalizëm në trajtimin e projekteve.",
+        "descriptionSq": "Transparencë, përgjegjshmëri dhe respektim i standardeve profesionale, etike dhe shkencore në çdo angazhim.",
         "titleEn": "Integrity",
-        "descriptionEn": "Transparency and professionalism in handling projects."
+        "descriptionEn": "Transparency, accountability, and adherence to professional, ethical, and scientific standards in every undertaking."
+      },
+      {
+        "_key": "values-3",
+        "_type": "aboutItem",
+        "titleSq": "Bashkëpunimi",
+        "descriptionSq": "Nxitja e shkëmbimit të njohurive dhe bashkëpunimit ndërdisiplinor për zhvillimin e zgjidhjeve me vlerë të përbashkët.",
+        "titleEn": "Collaboration",
+        "descriptionEn": "Promoting knowledge sharing and interdisciplinary collaboration to develop solutions that create shared value."
+      },
+      {
+        "_key": "values-4",
+        "_type": "aboutItem",
+        "titleSq": "Zhvillimi i vazhdueshëm",
+        "descriptionSq": "Përkushtimi ndaj kërkimit shkencor, edukimit dhe përvetësimit të teknologjive të reja si baza të progresit profesional.",
+        "titleEn": "Continuous Development",
+        "descriptionEn": "A commitment to scientific research, education, and emerging technologies as foundations for professional progress."
+      },
+      {
+        "_key": "values-5",
+        "_type": "aboutItem",
+        "titleSq": "Qëndrueshmëria",
+        "descriptionSq": "Zhvillimi i zgjidhjeve që mbështesin menaxhimin e përgjegjshëm të territorit, mbrojtjen e mjedisit dhe vendimmarrjen e informuar.",
+        "titleEn": "Sustainability",
+        "descriptionEn": "Developing solutions that support responsible territorial management, environmental protection, and informed decision-making."
       }
     ]
   },
